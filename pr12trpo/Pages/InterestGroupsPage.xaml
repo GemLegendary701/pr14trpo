@@ -1,0 +1,59 @@
+﻿<Page x:Class="pr12trpo.Pages.InterestGroupsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="InterestGroupsPage"
+      Background="white">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal">
+            <Button Click="GoBack" 
+                    Margin="5" 
+                    Padding="10 5"
+                    Background="blue" 
+                    Foreground="White">Назад</Button>
+            <Button Click="AddGroup" 
+                    Margin="5" 
+                    Padding="10 5"
+                    Background="green" 
+                    Foreground="White">Добавить группу</Button>
+        </StackPanel>
+
+        <ListView Grid.Row="1" x:Name="GroupsListView" Margin="0 10 0 0">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="ID" DisplayMemberBinding="{Binding Group.Id}" Width="50"/>
+                    <GridViewColumn Header="Название" DisplayMemberBinding="{Binding Group.Title}" Width="140"/>
+                    <GridViewColumn Header="Описание" DisplayMemberBinding="{Binding Group.Description}" Width="140"/>
+                    <GridViewColumn Header="Участников" DisplayMemberBinding="{Binding MembersCount}" Width="140"/>
+                    <GridViewColumn Header="Действия" Width="200">
+                        <GridViewColumn.CellTemplate>
+                            <DataTemplate>
+                                <StackPanel Orientation="Horizontal">
+                                    <Button Content="Участники" 
+                                            Click="ViewMembers"
+                                            Tag="{Binding Group.Id}"
+                                            Margin="2"
+                                            Padding="5 2"
+                                            Background="orange"
+                                            Foreground="White"/>
+                                    <Button Content="Удалить" 
+                                            Click="DeleteGroup"
+                                            Tag="{Binding Group.Id}"
+                                            Margin="2"
+                                            Padding="5 2"
+                                            Background="red"
+                                            Foreground="White"/>
+                                </StackPanel>
+                            </DataTemplate>
+                        </GridViewColumn.CellTemplate>
+                    </GridViewColumn>
+                </GridView>
+            </ListView.View>
+        </ListView>
+    </Grid>
+</Page>

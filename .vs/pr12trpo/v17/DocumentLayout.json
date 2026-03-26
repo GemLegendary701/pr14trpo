@@ -1,0 +1,586 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\groupmemberspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\groupmemberspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\usergroupspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\usergroupspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\services\\userinterestgroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\services\\userinterestgroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\addmembertogrouppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\addmembertogrouppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\addmembertogrouppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\addmembertogrouppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\usergroupspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\usergroupspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\models\\interestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\models\\interestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\services\\interestgroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\services\\interestgroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\groupmemberspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\groupmemberspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\interestgroupspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\interestgroupspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\interestgroupspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\interestgroupspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\interestgroupformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\interestgroupformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\interestgroupformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\interestgroupformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\roleuserspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\roleuserspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\rolelistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\rolelistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\models\\userinterestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\models\\userinterestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\roleuserspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\roleuserspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\models\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\models\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\userformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\userformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\services\\basedbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\services\\basedbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\rolelistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\rolelistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\migrations\\20260305103808_adduserprofiletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\migrations\\20260305103808_adduserprofiletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\migrations\\20260305092659_addroletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\migrations\\20260305092659_addroletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|c:\\users\\boris\\desktop\\\u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\pages\\userformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DA151E0D-6595-4128-B879-01B908D85D3D}|pr12trpo\\pr12trpo.csproj|solutionrelative:pr12trpo\\pages\\userformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 139,
+          "SelectedChildIndex": 31,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserGroupsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\UserGroupsPage.xaml.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\UserGroupsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\UserGroupsPage.xaml.cs",
+              "RelativeToolTip": "pr12trpo\\Pages\\UserGroupsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T10:39:28.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserGroupsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\UserGroupsPage.xaml",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\UserGroupsPage.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\UserGroupsPage.xaml",
+              "RelativeToolTip": "pr12trpo\\Pages\\UserGroupsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-26T10:36:12.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddMemberToGroupPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\AddMemberToGroupPage.xaml.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\AddMemberToGroupPage.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\AddMemberToGroupPage.xaml.cs",
+              "RelativeToolTip": "pr12trpo\\Pages\\AddMemberToGroupPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T10:07:27.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddMemberToGroupPage.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\AddMemberToGroupPage.xaml",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\AddMemberToGroupPage.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\AddMemberToGroupPage.xaml",
+              "RelativeToolTip": "pr12trpo\\Pages\\AddMemberToGroupPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-26T09:54:22.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GroupMembersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\GroupMembersPage.xaml.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\GroupMembersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\GroupMembersPage.xaml.cs",
+              "RelativeToolTip": "pr12trpo\\Pages\\GroupMembersPage.xaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwCYAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T09:51:24.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GroupMembersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\GroupMembersPage.xaml",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\GroupMembersPage.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\GroupMembersPage.xaml",
+              "RelativeToolTip": "pr12trpo\\Pages\\GroupMembersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-26T09:40:40.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InterestGroupFormPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\InterestGroupFormPage.xaml.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\InterestGroupFormPage.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\InterestGroupFormPage.xaml.cs",
+              "RelativeToolTip": "pr12trpo\\Pages\\InterestGroupFormPage.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwCAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T09:30:50.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "InterestGroupFormPage.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\InterestGroupFormPage.xaml",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\InterestGroupFormPage.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\InterestGroupFormPage.xaml",
+              "RelativeToolTip": "pr12trpo\\Pages\\InterestGroupFormPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-26T09:28:23.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InterestGroupsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\InterestGroupsPage.xaml.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\InterestGroupsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\InterestGroupsPage.xaml.cs",
+              "RelativeToolTip": "pr12trpo\\Pages\\InterestGroupsPage.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwE4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T11:55:54.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InterestGroupsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\InterestGroupsPage.xaml",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\InterestGroupsPage.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\InterestGroupsPage.xaml",
+              "RelativeToolTip": "pr12trpo\\Pages\\InterestGroupsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-19T11:54:39.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserInterestGroupService.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Services\\UserInterestGroupService.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Services\\UserInterestGroupService.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Services\\UserInterestGroupService.cs",
+              "RelativeToolTip": "pr12trpo\\Services\\UserInterestGroupService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T11:36:15.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InterestGroupService.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Services\\InterestGroupService.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Services\\InterestGroupService.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Services\\InterestGroupService.cs",
+              "RelativeToolTip": "pr12trpo\\Services\\InterestGroupService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwDkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T11:02:48.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserInterestGroup.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Models\\UserInterestGroup.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Models\\UserInterestGroup.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Models\\UserInterestGroup.cs",
+              "RelativeToolTip": "pr12trpo\\Models\\UserInterestGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:58:22.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InterestGroup.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Models\\InterestGroup.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Models\\InterestGroup.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Models\\InterestGroup.cs",
+              "RelativeToolTip": "pr12trpo\\Models\\InterestGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:48:20.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "pr12trpo\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAAAHQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T12:17:32.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20260305103808_AddUserProfileTable.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Migrations\\20260305103808_AddUserProfileTable.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Migrations\\20260305103808_AddUserProfileTable.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Migrations\\20260305103808_AddUserProfileTable.cs",
+              "RelativeToolTip": "pr12trpo\\Migrations\\20260305103808_AddUserProfileTable.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T12:15:33.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RoleUsersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\RoleUsersPage.xaml.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\RoleUsersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\RoleUsersPage.xaml.cs",
+              "RelativeToolTip": "pr12trpo\\Pages\\RoleUsersPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:31:37.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RoleUsersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\RoleUsersPage.xaml",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\RoleUsersPage.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\RoleUsersPage.xaml",
+              "RelativeToolTip": "pr12trpo\\Pages\\RoleUsersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T11:30:51.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RoleListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\RoleListPage.xaml.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\RoleListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\RoleListPage.xaml.cs",
+              "RelativeToolTip": "pr12trpo\\Pages\\RoleListPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:30:23.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RoleListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\RoleListPage.xaml",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\RoleListPage.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\RoleListPage.xaml",
+              "RelativeToolTip": "pr12trpo\\Pages\\RoleListPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T11:28:21.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20260305092659_AddRoleTable.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Migrations\\20260305092659_AddRoleTable.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Migrations\\20260305092659_AddRoleTable.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Migrations\\20260305092659_AddRoleTable.cs",
+              "RelativeToolTip": "pr12trpo\\Migrations\\20260305092659_AddRoleTable.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T12:04:43.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Services\\RoleService.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Services\\RoleService.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Services\\RoleService.cs",
+              "RelativeToolTip": "pr12trpo\\Services\\RoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T09:43:53.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Services\\UserService.cs",
+              "RelativeToolTip": "pr12trpo\\Services\\UserService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAUwCEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T16:19:48.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserFormPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\UserFormPage.xaml.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\UserFormPage.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\UserFormPage.xaml.cs",
+              "RelativeToolTip": "pr12trpo\\Pages\\UserFormPage.xaml.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAAADAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T16:40:13.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UserFormPage.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\UserFormPage.xaml",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\UserFormPage.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\UserFormPage.xaml",
+              "RelativeToolTip": "pr12trpo\\Pages\\UserFormPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-25T16:38:02.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\MainPage.xaml.cs",
+              "RelativeToolTip": "pr12trpo\\Pages\\MainPage.xaml.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwDgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T16:34:24.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\MainWindow.xaml.cs",
+              "RelativeToolTip": "pr12trpo\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAcwC4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T10:09:51.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "pr12trpo\\Pages\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Pages\\MainPage.xaml",
+              "RelativeToolTip": "pr12trpo\\Pages\\MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-25T16:33:27.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ObservableObject.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Models\\ObservableObject.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Models\\ObservableObject.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Models\\ObservableObject.cs",
+              "RelativeToolTip": "pr12trpo\\Models\\ObservableObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T16:29:37.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BaseDbService.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Services\\BaseDbService.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Services\\BaseDbService.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Services\\BaseDbService.cs",
+              "RelativeToolTip": "pr12trpo\\Services\\BaseDbService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T08:48:29.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "pr12trpo\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwCYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T16:00:38.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Models\\Role.cs",
+              "RelativeToolTip": "pr12trpo\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T08:50:35.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Models\\User.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Models\\User.cs",
+              "RelativeToolTip": "pr12trpo\\Models\\User.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAADwv0EAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T15:59:36.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Models\\UserProfile.cs",
+              "RelativeDocumentMoniker": "pr12trpo\\Models\\UserProfile.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\Models\\UserProfile.cs",
+              "RelativeToolTip": "pr12trpo\\Models\\UserProfile.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T10:29:36.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "pr12trpo\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\pr12trpo\\pr12trpo\\MainWindow.xaml",
+              "RelativeToolTip": "pr12trpo\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-25T15:51:22.689Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

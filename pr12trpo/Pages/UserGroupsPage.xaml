@@ -1,0 +1,39 @@
+﻿<Page x:Class="pr12trpo.Pages.UserGroupsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="UserGroupsPage"
+      Background="white">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal">
+            <Button Click="GoBack" 
+                    Margin="5" 
+                    Padding="10 5"
+                    Background="blue" 
+                    Foreground="White">Назад</Button>
+            <TextBlock x:Name="UserTitleText" 
+                       VerticalAlignment="Center"
+                       Margin="20 0 0 0"
+                       FontSize="16"
+                       FontWeight="Bold"/>
+        </StackPanel>
+
+        <ListView Grid.Row="1" 
+                  x:Name="GroupsListView"
+                  Margin="0 10 0 0">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="ID" DisplayMemberBinding="{Binding GroupId}" Width="80"/>
+                    <GridViewColumn Header="Название группы" DisplayMemberBinding="{Binding GroupTitle}" Width="180"/>
+                    <GridViewColumn Header="Дата вступления" DisplayMemberBinding="{Binding JoinedAt}" Width="170"/>
+                    <GridViewColumn Header="Статус" DisplayMemberBinding="{Binding Status}" Width="120"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+    </Grid>
+</Page>
